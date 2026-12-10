@@ -19,7 +19,7 @@ For a bigger presentation, set the model a goal to work towards, so it keeps wor
 
 [The demo](https://makstheimba.github.io/present-for-humans/) explains it: it is a presentation about this repo, built with this repo. The working details for the agent are in [`.claude/skills/3d-presentation/SKILL.md`](.claude/skills/3d-presentation/SKILL.md).
 
-Presenting needs nothing installed: the folder is a static site with three.js vendored, so any static host works, GitHub Pages included.
+Building needs Node and Playwright, so the agent can take screenshots. The result is a static folder with three.js vendored: host it anywhere, GitHub Pages included, and whoever watches installs nothing.
 
 ## Licence
 

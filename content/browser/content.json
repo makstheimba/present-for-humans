@@ -2,17 +2,8 @@
   "title": "How it works",
   "stages": [
     {
-      "cap": "No build step: a static folder that any browser opens",
-      "calls": [
-        {
-          "big": "0",
-          "small": "packages to install to present"
-        },
-        {
-          "big": "three.js",
-          "small": "vendored, one file"
-        }
-      ]
+      "cap": "The result is a static folder: host it anywhere, open it in any browser",
+      "calls": []
     }
   ]
 }
