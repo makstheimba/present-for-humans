@@ -17,6 +17,10 @@ content/<id>/         captions, numbers and images of one scene
 tools/                screenshot, test, record
 ```
 
+## Setting up
+
+Run `npm install` and `npx playwright install chromium` once; the tools below need them. `node tools/page.mjs` serves the presentation on `http://127.0.0.1:8765/` for the user to watch.
+
 ## Before building
 
 Ask until you know: who watches, the three to six ideas they should remember, and what real material exists (screenshots, numbers with sources). One idea is one scene. Then lay out `src/world.js`: one region per scene, in story order, about 22 × 14 units each with a 4-unit gap. A scene builds only inside its own region.

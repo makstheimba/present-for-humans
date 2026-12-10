@@ -2,21 +2,11 @@
   "title": "How to use it",
   "stages": [
     {
-      "cap": "Clone the repo and describe what you would like to build",
+      "cap": "Ask your agent to set it up, then describe what you would like to build",
       "calls": []
     },
     {
-      "cap": "Set a goal, so the model works on the visuals for a longer time",
-      "calls": [
-        { "big": "30 min – 2 h", "small": "of work towards one goal" }
-      ]
-    },
-    {
-      "cap": "Get rid of slop: go through it as if presenting to others, fix what is off, repeat",
-      "calls": []
-    },
-    {
-      "cap": "Create your own style to make the presentation look distinct",
+      "cap": "Present it as if to others to find the slop, then give it your own style",
       "calls": []
     }
   ]

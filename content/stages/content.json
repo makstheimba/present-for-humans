@@ -18,7 +18,7 @@
       "cap": "Jump to any stage: the world resets, earlier stages finish at once, this one plays",
       "calls": [
         {
-          "big": "?stage=2",
+          "big": "?stage=4",
           "small": "every stage has its own link"
         }
       ]

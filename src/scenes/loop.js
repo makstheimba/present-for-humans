@@ -3,9 +3,9 @@ import { C, ANCHORS, v, box, person, setColor, tex, textTex, fly, at, pop } from
 import { platform, monitor } from '../engine/kit.js';
 import { REGIONS } from '../world.js';
 
-const R = REGIONS.loop, N = 12, X = (i) => (i - (N - 1) / 2) * 1.55;
-const ASK = textTex(['$ node tools/shot.mjs \\', '    "stage=1&hold" out.png 4'], { size: 40 });
-const RUN = textTex(['$ node tools/tour.mjs out', 'stage 1/12 ...', 'stage 2/12 ...', '...', 'stage 12/12 ...', 'OK'], { size: 40 });
+const R = REGIONS.loop, N = 10, X = (i) => (i - (N - 1) / 2) * 1.8;
+const ASK = textTex(['$ node tools/shot.mjs \\', '    "stage=3&hold" out.png 4'], { size: 40 });
+const RUN = textTex(['$ node tools/tour.mjs out', 'stage 1/10 ...', 'stage 2/10 ...', '...', 'stage 10/10 ...', 'OK'], { size: 40 });
 let P, desk, tiles, shot;
 
 const tick = (n) => tiles.forEach((t, i) => setColor(t, i < n ? C.green : C.idle));
@@ -19,7 +19,7 @@ export default {
     [-2.7, 2.7].forEach((x) => box(.2, 1.4, 2, C.desk, x, .75, 1, P.g));
     desk = monitor(5, ASK, 0, 3.4, .6, P.g, { stand: false, tilt: .08 });
     person(0, 3.4, C.orange, Math.PI, 1.3, P.g);
-    tiles = Array.from({ length: N }, (_, i) => box(1.2, 1, .2, C.idle, X(i), 4.6, P.wallZ + .1, P.g));
+    tiles = Array.from({ length: N }, (_, i) => box(1.4, 1, .2, C.idle, X(i), 4.6, P.wallZ + .1, P.g));
   },
   reset() { desk.show(ASK); tick(0); },
   stages: [

@@ -6,20 +6,14 @@ Animated 3D presentations that an AI coding agent builds for you, on three.js. [
 
 ## How to use it
 
-Clone the repo, open it in your coding agent and describe what you would like to build.
-
-```bash
-git clone https://github.com/makstheimba/present-for-humans
-cd present-for-humans
-npm install && npx playwright install chromium   # lets the agent see its own work
-node tools/page.mjs                              # opens on http://127.0.0.1:8765/
-```
+Ask your agent to set it up: give it the link to this repo. Then describe what you would like to build.
 
 Tips:
 
-- **Set a goal.** Give the model a goal to work towards, so it keeps working on the visuals for a longer time: 30 minutes to 2 hours.
 - **Get rid of slop.** When the presentation is done, go through it as if you were presenting it to others. This is how you find the inconsistencies in it. With a few more runs you get rid of the slop and perfect it.
 - **Create your own style.** A unique look makes your presentation distinct.
+
+For a bigger presentation, set the model a goal to work towards, so it keeps working on the visuals for a longer time: 30 minutes to 2 hours.
 
 ## How it works
 
