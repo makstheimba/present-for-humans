@@ -2,7 +2,7 @@
 
 Animated 3D presentations that an AI coding agent builds for you. You describe the story; the agent builds a small 3D world, moves a camera through it stage by stage, and checks its own work by looking at screenshots.
 
-The presentation in this repo explains how the repo works. Run it, then replace it with yours.
+The presentation in this repo explains how the repo works: [watch it live](https://makstheimba.github.io/present-for-humans/). Run it, then replace it with yours.
 
 ## Run it
 
