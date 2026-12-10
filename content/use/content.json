@@ -3,10 +3,13 @@
   "stages": [
     {
       "cap": "Ask your agent to set it up, then describe what you would like to build",
-      "calls": []
+      "calls": [
+        { "big": "← →", "small": "use arrows to move" },
+        { "big": "space", "small": "to pause" }
+      ]
     },
     {
-      "cap": "Present it as if to others to find the slop, then give it your own style",
+      "cap": "Present it to yourself as though you are presenting to others, to catch the slop",
       "calls": []
     }
   ]

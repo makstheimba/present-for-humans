@@ -6,7 +6,7 @@ Animated 3D presentations that an AI coding agent builds for you, on three.js. [
 
 ## How to use it
 
-Ask your agent to set it up: give it the link to this repo. Then describe what you would like to build.
+Ask your agent to set it up: give it the link to this repo. Then describe what you would like to build. In the presentation, use arrows to move and space to pause.
 
 Tips:
 
