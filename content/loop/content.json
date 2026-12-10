@@ -1,0 +1,27 @@
+{
+  "title": "Check loop",
+  "stages": [
+    {
+      "cap": "The agent screenshots any stage and looks at its own work",
+      "calls": [
+        {
+          "big": "shot.mjs",
+          "small": "one stage, at any second"
+        }
+      ]
+    },
+    {
+      "cap": "One command plays the whole tour and fails on any error",
+      "calls": [
+        {
+          "big": "tour.mjs",
+          "small": "every stage, before every commit"
+        },
+        {
+          "big": "8 / 8",
+          "small": "stages OK"
+        }
+      ]
+    }
+  ]
+}

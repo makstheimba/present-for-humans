@@ -1,0 +1,1 @@
+This repo is an animated 3D presentation. Before changing a scene, a stage or a caption, load the `3d-presentation` skill in `.claude/skills/`. A change is done when `node tools/tour.mjs` prints `OK` and you have looked at the screenshots of the stages you touched.

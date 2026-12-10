@@ -1,0 +1,27 @@
+{
+  "title": "Stages",
+  "stages": [
+    {
+      "cap": "Each stage says where the camera looks and what plays",
+      "calls": [
+        {
+          "big": "focus · span",
+          "small": "where the camera looks"
+        },
+        {
+          "big": "run()",
+          "small": "what plays on this stage"
+        }
+      ]
+    },
+    {
+      "cap": "Jump to any stage: the world resets, earlier stages finish at once, this one plays",
+      "calls": [
+        {
+          "big": "?stage=2",
+          "small": "every stage has its own link"
+        }
+      ]
+    }
+  ]
+}

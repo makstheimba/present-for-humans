@@ -1,0 +1,15 @@
+{
+  "name": "present-for-humans",
+  "version": "0.1.0",
+  "description": "Animated 3D presentations built by an AI agent: three.js, a stage contract and a screenshot loop.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node tools/page.mjs",
+    "test": "node tools/tour.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.61.1"
+  }
+}

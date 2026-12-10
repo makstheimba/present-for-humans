@@ -1,0 +1,14 @@
+{
+  "title": "Content",
+  "stages": [
+    {
+      "cap": "Words and numbers live in JSON, apart from the code",
+      "calls": [
+        {
+          "big": "1 line",
+          "small": "to change a caption"
+        }
+      ]
+    }
+  ]
+}

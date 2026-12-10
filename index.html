@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Present for humans</title>
+<style>
+  :root { --ink:#17171a; --soft:#5b5a55; --mute:#9a978f; --line:rgba(23,23,26,.14); --bg:#f1efe9; --blue:#2f5bea; }
+  html, body { margin:0; height:100%; overflow:hidden; background:var(--bg); color:var(--ink);
+    font-family:Inter, "Helvetica Neue", Helvetica, Arial, sans-serif; -webkit-font-smoothing:antialiased; }
+  #title { position:fixed; left:2.6vw; top:3vh; font-size:clamp(13px,1vw,18px); z-index:2; font-weight:500; letter-spacing:.01em;
+    background:rgba(255,255,255,.9); padding:.5em .95em; border-radius:99px; box-shadow:0 1px 2px rgba(23,23,26,.06), 0 6px 18px rgba(23,23,26,.08); }
+  #title b { font-weight:800; }
+  #shade { position:fixed; left:0; right:0; bottom:0; height:33vh; z-index:1; pointer-events:none;
+    background:linear-gradient(to bottom, rgba(241,239,233,0), rgba(241,239,233,.94) 30%, rgb(241,239,233) 46%); }
+  #cap { position:fixed; left:3.2vw; bottom:9.5vh; max-width:46vw; transition:opacity .4s; z-index:2; }
+  #num { font-size:clamp(11px,.82vw,15px); color:var(--blue); font-weight:700; letter-spacing:.12em; text-transform:uppercase; }
+  #txt { font-size:clamp(26px,2.75vw,52px); font-weight:800; line-height:1.06; letter-spacing:-.022em; margin-top:.32em; text-wrap:balance; }
+  #calls { position:fixed; right:3.2vw; bottom:9.5vh; width:46vw; display:flex; gap:2.2vw; justify-content:flex-end; z-index:2; }
+  .call { flex:0 1 13.5vw; opacity:0; transform:translateY(10px); transition:opacity .6s, transform .6s; }
+  .call.on { opacity:1; transform:none; }
+  .call b { display:block; font-size:clamp(22px,2.15vw,42px); font-weight:800; line-height:1; letter-spacing:-.03em; font-variant-numeric:tabular-nums; white-space:nowrap; }
+  .call span { display:block; font-size:clamp(11px,.84vw,16px); color:var(--soft); margin-top:.5em; line-height:1.3; }
+  #bar { position:fixed; left:3.2vw; right:3.2vw; bottom:3.2vh; display:flex; gap:.5vw; z-index:2; }
+  #bar > div { min-width:0; cursor:pointer; padding-top:.5em; }
+  #bar span { display:block; font-size:clamp(10px,.72vw,13px); font-weight:600; color:var(--mute); white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
+    margin-bottom:.55em; transition:color .4s; }
+  #bar .on span, #bar > div:hover span { color:var(--ink); }
+  #bar b { display:block; height:3px; border-radius:3px; background:var(--line); position:relative; overflow:hidden; }
+  #bar i { position:absolute; inset:0; border-radius:3px; background:var(--ink); transform-origin:left; transform:scaleX(0); }
+  .lbl { font-size:clamp(12px,.92vw,17px); font-weight:700; color:var(--ink);
+    background:rgba(255,255,255,.92); padding:.32em .8em; border-radius:99px; white-space:nowrap; transition:opacity .5s;
+    box-shadow:0 1px 2px rgba(23,23,26,.08), 0 6px 18px rgba(23,23,26,.1); }
+  .lbl.big { font-size:clamp(14px,1.3vw,26px); font-weight:800; padding:.4em 1em; }
+  .lbl.note { font-size:clamp(11px,.8vw,15px); font-weight:600; border-radius:.5em; border-left:3px solid var(--blue); padding:.3em .65em; }
+  .pop { font-size:clamp(18px,1.6vw,30px); font-weight:700; background:#fff; padding:.1em .6em; border-radius:99px;
+    box-shadow:0 1px 2px rgba(23,23,26,.08), 0 8px 24px rgba(23,23,26,.14); animation:pop .35s cubic-bezier(.2,1.4,.4,1); }
+  @keyframes pop { from { scale:.6; opacity:0; } }
+</style>
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+</script>
+</head>
+<body>
+<div id="title"><b>Present</b> for humans</div>
+<div id="shade"></div>
+<div id="cap"><div id="num"></div><div id="txt"></div></div>
+<div id="calls"></div>
+<div id="bar"></div>
+<script type="module" src="src/engine/runner.js"></script>
+</body>
+</html>

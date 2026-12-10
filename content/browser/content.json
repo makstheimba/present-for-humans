@@ -1,0 +1,18 @@
+{
+  "title": "No build",
+  "stages": [
+    {
+      "cap": "No build step: a static folder that any browser opens",
+      "calls": [
+        {
+          "big": "0",
+          "small": "packages to install to present"
+        },
+        {
+          "big": "three.js",
+          "small": "vendored, one file"
+        }
+      ]
+    }
+  ]
+}
