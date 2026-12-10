@@ -1,5 +1,5 @@
 {
-  "title": "No build",
+  "title": "How it works",
   "stages": [
     {
       "cap": "No build step: a static folder that any browser opens",
